@@ -1,1 +1,188 @@
-@import "tailwindcss";
+/* Import Tailwind 4.0 core utilities */
+@import 'tailwindcss';
+
+/* Custom theme variables */
+@theme {
+  --color-brandColor: #0f3bc5;
+  --color-bg: #f3f4f6;
+  --color-text: #1f2937;
+  --color-primary: #3b82f6;
+  --color-primary-dark: #2563eb;
+  --color-primary-darker: #1d4ed8;
+  --color-gray-50: #f9fafb;
+  --color-gray-100: #f3f4f6;
+  --color-gray-200: #e5e7eb;
+  --color-gray-500: #6b7280;
+  --color-green-500: #22c55e;
+  --color-yellow-400: #facc15;
+  --color-purple-500: #a855f7;
+}
+
+/* Base styles */
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  margin: 0;
+  padding: 0;
+}
+
+/* Background color utilities */
+.bg-brand { background-color: var(--color-brandColor); }
+.bg-primary { background-color: var(--color-primary); }
+.bg-primary-dark { background-color: var(--color-primary-dark); }
+.bg-primary-darker { background-color: var(--color-primary-darker); }
+.bg-gray-50 { background-color: var(--color-gray-50); }
+.bg-gray-100 { background-color: var(--color-gray-100); }
+.bg-gray-200 { background-color: var(--color-gray-200); }
+.bg-gray-500 { background-color: var(--color-gray-500); }
+.bg-green-500 { background-color: var(--color-green-500); }
+.bg-yellow-400 { background-color: var(--color-yellow-400); }
+.bg-purple-500 { background-color: var(--color-purple-500); }
+
+/* Text color utilities */
+.text-white { color: #ffffff; }
+.text-primary { color: var(--color-primary); }
+.text-primary-dark { color: var(--color-primary-dark); }
+.text-gray-500 { color: var(--color-gray-500); }
+.text-gray-600 { color: #4b5563; }
+.text-gray-700 { color: #374151; }
+.text-gray-800 { color: var(--color-text); }
+
+/* Shadows */
+.shadow { box-shadow: 0 1px 2px rgba(0,0,0,0.05); }
+.shadow-md { box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+.shadow-lg { box-shadow: 0 10px 15px rgba(0,0,0,0.1); }
+
+/* Borders & Radius */
+.border { border: 1px solid #d1d5db; }
+.rounded { border-radius: 0.375rem; }
+.rounded-lg { border-radius: 0.5rem; }
+.rounded-2xl { border-radius: 1rem; }
+
+/* Padding & Margin utilities */
+.p-1 { padding: 0.25rem; }
+.p-2 { padding: 0.5rem; }
+.p-3 { padding: 0.75rem; }
+.p-4 { padding: 1rem; }
+.p-5 { padding: 1.25rem; }
+.p-6 { padding: 1.5rem; }
+
+.m-1 { margin: 0.25rem; }
+.m-2 { margin: 0.5rem; }
+.m-3 { margin: 0.75rem; }
+.m-4 { margin: 1rem; }
+.m-5 { margin: 1.25rem; }
+.m-6 { margin: 1.5rem; }
+
+/* Text sizes */
+.text-xs { font-size: 0.75rem; }
+.text-sm { font-size: 0.875rem; }
+.text-base { font-size: 1rem; }
+.text-lg { font-size: 1.125rem; }
+.text-xl { font-size: 1.25rem; }
+.text-2xl { font-size: 1.5rem; }
+.text-3xl { font-size: 1.875rem; }
+
+/* Flex & Grid utilities */
+.flex { display: flex; }
+.grid { display: grid; }
+.items-center { align-items: center; }
+.justify-center { justify-content: center; }
+.justify-between { justify-content: space-between; }
+.gap-2 { gap: 0.5rem; }
+.gap-3 { gap: 0.75rem; }
+.gap-4 { gap: 1rem; }
+.gap-6 { gap: 1.5rem; }
+
+/* Width & Height */
+.w-full { width: 100%; }
+.max-w-lg { max-width: 32rem; }
+.max-w-3xl { max-width: 48rem; }
+.h-10 { height: 2.5rem; }
+.h-[80vh] { height: 80vh; }
+
+/* Cursor */
+.cursor-pointer { cursor: pointer; }
+
+/* Font weight */
+.font-bold { font-weight: 700; }
+.font-medium { font-weight: 500; }
+.font-semibold { font-weight: 600; }
+.font-serif { font-family: serif; }
+
+/* Text alignment */
+.text-center { text-align: center; }
+/* BUTTON BASE */
+.btn {
+  @apply px-6 py-2 rounded-2xl font-semibold transition-all duration-300 shadow-sm focus:outline-none focus:ring-2 focus:ring-offset-1;
+}
+
+/* PRIMARY BUTTON */
+.btn-primary {
+  background-color: var(--color-primary);
+  color: white;
+}
+.btn-primary:hover {
+  background-color: var(--color-primary-dark);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+.btn-primary:focus {
+  ring-color: var(--color-primary);
+}
+
+/* SECONDARY BUTTON */
+.btn-secondary {
+  border: 1px solid var(--color-primary);
+  color: var(--color-primary);
+  background-color: transparent;
+}
+.btn-secondary:hover {
+  background-color: var(--color-primary-darker);
+  color: white;
+}
+
+/* SUCCESS BUTTON */
+.btn-success {
+  background-color: var(--color-green-500);
+  color: white;
+}
+.btn-success:hover {
+  background-color: #16a34a; /* darker green */
+}
+
+/* DANGER BUTTON */
+.btn-danger {
+  background-color: #ef4444; /* red-500 */
+  color: white;
+}
+.btn-danger:hover {
+  background-color: #dc2626; /* red-600 */
+}
+
+/* LINK BUTTON */
+.btn-link {
+  background-color: transparent;
+  color: var(--color-primary);
+  text-decoration: underline;
+}
+.btn-link:hover {
+  color: var(--color-primary-dark);
+}
+@keyframes bounce-scale {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+}
+
+@keyframes fade-in {
+  0% { opacity: 0; transform: translateY(10px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+.animate-bounce-scale {
+  animation: bounce-scale 1s ease-in-out;
+}
+
+.animate-fade-in {
+  animation: fade-in 1s ease forwards;
+}
